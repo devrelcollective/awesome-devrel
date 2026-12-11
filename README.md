@@ -127,7 +127,6 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 
 ## Product feedback
 * [Haxor](https://haxor.sh/platform/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
-* [EnjoyHQ](https://getenjoyhq.com/): When your team wants to discover customer problems, do research for a new feature, collect evidence for your next sprint planning, share research findings and more, NomNom has your back.
 * [UserVoice](https://uservoice.com): User feedback software to help you listen to your customers, focus product development efforts on features that matter, and innovate efficiently.
 * [HotJar](https://www.hotjar.com/): Record and replay onboarding flows. Cheaper than FullStory.
 
@@ -164,7 +163,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [slides.com](https://slides.com/): Make better presentations. Slides is a place for creating, presenting and sharing slide decks.
 * [deckdeckgo.com](https://deckdeckgo.com/): Create presentations that work as standalone apps at any device, everywhere ([see example video](https://www.youtube.com/watch?v=3o3oGBTTRSs))
 * [Slidev](https://sli.dev/): Slidev aims to provide the flexibility and interactivity for developers to make their presentations even more interesting, expressive, and attractive by using the tools and technologies they are already familiar with.
-* [SliDesk](https://slidesk.github.io/slidesk-doc/): SliDesk allows you to focus on your content. You write your slides with MarkDown. An ecosystem exists for components and plugins.
+* [SliDesk](https://slidesk.github.io/slidesk/): Write your slides in Markdown with native translations, present them with a speaker view on your phone, and export them to PDF or PowerPoint. A single binary, no build step.
 
 ## Real time interactions
 * [kahoot.com](https://kahoot.com/): Game-based platform that makes learning awesome for millions of people all over the world. **Useful for real time surveys**
