@@ -183,6 +183,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Tech Daily CFP](https://mailchi.mp/f2e4ba861211/techdailycfp): Sends a daily newsletter of CFPs.
 * [Developers Conferences Agenda/list](https://github.com/scraly/developers-conferences-agenda/) - A list of worldwide conferences since 2017 with date and location
 * [Sessionize](https://sessionize.com/) - Awesome tool for Call for Papers, Schedule and Speaker Management.
+* [Conventions.io](https://conventions.io/call-for-papers): Directory of upcoming tech conferences with open CFPs sorted by deadline. Dates and deadlines are checked against each organizer's site, and CFP deadlines are available as calendar (ICS) feeds.
 
 ## Developer Reach & Advertising
 * [daily.dev](https://daily.dev): Developer content platform with 1M+ developers. Offers native feed ads and newsletter sponsorships to reach software engineers. [Advertise](https://business.daily.dev)
