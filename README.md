@@ -80,11 +80,9 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [CodePen](https://codepen.io/trending): CodePen.io is a social development environment for front-end designers and developers. Build and deploy a website, show off your work, build test cases to learn and debug, and find inspiration.
 * [CodeSandbox](https://codesandbox.io/): Create, share, and get feedback with collaborative sandboxes for rapid web development.
 * [Tuple](https://tuple.app/): The best remote pair programming app on macOS.
-* [RunKit](https://runkit.com/): RunKit is a node playground in your browser.
 * [Observable](https://observablehq.com/): Explore, analyze, and explain data. As a team.
 * [Jupyter](https://jupyter.org/): Project Jupyter develops open-source software, open standards, and services for interactive computing across dozens of programming languages.
 * [replit](https://replit.com/): Code, create, and learn together.
-* [CoScreen](https://www.coscreen.co/): Collaborative screen sharing and video chat. One click to share and co-edit any window. Bring your team closer to you.
 
 ## Meeting scheduler
 * [claralabs.com](https://claralabs.com/): Clara is your partner in doing great work - a virtual employee that schedules your meetings.
@@ -98,8 +96,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Brella.io](https://www.brella.io/event-matchmaking): event matchmaking, engament, etc
 * [Gather.town](https://gather.town/): Gather is a video-calling space that lets multiple people hold separate conversations in parallel, walking in and out of those conversations just as easily as they would in real life
 * [Spatial.chat](https://spatial.chat/): Video chat conversations that recreate real-life social interactions
-* [Butter](https://butter.us/): Butter is a video conferencing tool that empowers facilitators to run interactive, buttery smooth online workshops.
-* [Virtual Event Starter Kit](https://vercel.com/virtual-event-starter-kit): Free, open-source template using Next.js and Vercel
+* [Virtual Event Starter Kit](https://github.com/vercel/virtual-event-starter-kit): Free, open-source template using Next.js and Vercel
 
 ## Analytics and CRM
 * [Moesif Developer Relations Management](https://www.moesif.com/solutions/developer-relations): Understand API adoption and keep developers informed automatically.
