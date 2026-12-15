@@ -261,6 +261,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [CommonRoom](https://www.commonroom.io/): Community growth platform
 * [crowd.dev](https://crowd.dev): Find high-intent accounts in your developer data ([GitHub repo](https://github.com/CrowdDotDev/crowd.dev))
 * [OpenSparta](https://opensparta.com/en): Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.
+* [SeedTopic](https://seedtopic.com/en/home): Self-serve Reddit community marketing platform and OpenAPI 3.1 REST API with free real-time brand diagnostics, subreddit rule pre-checks, scheduled posting, logged-out visibility verification, daily post impression screenshots, and 48h-30d retention guarantees.
 
 ## Diversity, Equity and Inclusion
 
