@@ -103,6 +103,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Savannah CRM](https://www.savannahhq.com): Understand your Community better across multiple sources, track engagement and contributions.
 * [GetSphere](https://getsphere.dev): An open source, community-driven platform that empowers you to track, engage, and grow your community across multiple platforms. Built on the foundation of Crowd.dev, GetSphere is committed to putting community first.
 * [Warmgraph](https://github.com/psinglap/warmgraph): Open-source engagement loop that finds developer conversations about your problem on 8 platforms, drafts replies with Claude for a person to approve, and tracks posts in Notion with a daily Slack digest.
+* [A7s Analytics (A7s.ai)](https://a7s.ai/): Privacy-first web and AI traffic analytics for developer docs and products, tracking human visits, AI crawlers, and payment revenue attribution with a lightweight MIT tracker, free tier, and hosted remote MCP server.
 
 ## Developer portals and documentation
 * [developerhub.io](http://developerhub.io/): Documentation tool to write, publish, review, analyse and collect feedback on personalised customer-facing API docs.
