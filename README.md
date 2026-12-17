@@ -130,6 +130,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Haxor](https://haxor.sh/platform/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
 * [UserVoice](https://uservoice.com): User feedback software to help you listen to your customers, focus product development efforts on features that matter, and innovate efficiently.
 * [HotJar](https://www.hotjar.com/): Record and replay onboarding flows. Cheaper than FullStory.
+* [Hearl](https://hearl.org): Shared inbox for public conversations about your product: collects posts from X, Reddit, Hacker News, GitHub issues and app store reviews, uses AI to flag what needs a reply, and tracks an owner, due date and outcome for each conversation. Never posts publicly; free plan available.
 
 ## GIF creation
 * [Cleanshot X](https://cleanshot.com/) (for Mac): Easily capture your screen in images, GIFs and videos. Powerful tooling for making good-looking screenshots.
