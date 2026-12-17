@@ -153,6 +153,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [StreamYard](https://streamyard.com/): StreamYard is a live streaming studio in your browser. Interview guests, brand your broadcast, and much more. Stream directly to Facebook, YouTube, LinkedIn, and other platforms.
 * [Restream](https://restream.io/): Restream allows you to stream live to 30+ social platforms at once.
 * [Zoom.us](https://zoom.us/): Great service for hold and record videocalls. Also saves any chat messages into a separate file.
+* [tday.com](https://tday.com/): Your coding agent (Claude Code, Cursor or Codex) records narrated demos of the app you are building, and tday.com adds the voiceover, cursor, captions and music. Re-recording after a release keeps the same link and embeds.
 
 ## Form creation
 * [typeform.com](https://www.typeform.com/): Build beautiful, engaging, and conversational online forms, surveys, quizzes, landing pages, and much more
