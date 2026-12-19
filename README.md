@@ -144,6 +144,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Screen studios](https://screen.studio/) (for Mac): Super slick screen recorder for demo videos, can also export GIFs.
 * [terminalizer](https://github.com/faressoft/terminalizer): Record terminal sessions and save to GIF.
 
+* [UMD Video to GIF Maker](https://umd.designoasisco.com/tools/video-to-gif): Free online tool to convert video clips into GIFs in the browser, with no uploads or accounts required.
 ## Video recording and live streaming
 * [obsproject.com](https://obsproject.com/): Free and open source software for video recording and live streaming. Download and start streaming quickly and easily on Windows, Mac or Linux.
 * [OBS Ninja](https://obs.ninja/): Bring live video from your smartphone, remote computer, or friends directly into OBS or other studio software.
