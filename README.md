@@ -154,6 +154,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [StreamYard](https://streamyard.com/): StreamYard is a live streaming studio in your browser. Interview guests, brand your broadcast, and much more. Stream directly to Facebook, YouTube, LinkedIn, and other platforms.
 * [Restream](https://restream.io/): Restream allows you to stream live to 30+ social platforms at once.
 * [Zoom.us](https://zoom.us/): Great service for hold and record videocalls. Also saves any chat messages into a separate file.
+* [VideoTranslator.org](https://videotranslator.org/): Browser-based video subtitle translation, MP4 burn-in, and AI voice dubbing across 31 languages (up to 120 min / 2 GB) for global DevRel talks and tutorials; includes a free [SRT translator](https://videotranslator.org/tools/srt-translator) and [YouTube video localization workflow](https://videotranslator.org/translate-youtube-video) with pay-as-you-go credits from $2.
 
 ## Form creation
 * [typeform.com](https://www.typeform.com/): Build beautiful, engaging, and conversational online forms, surveys, quizzes, landing pages, and much more
