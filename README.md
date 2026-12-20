@@ -263,6 +263,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [crowd.dev](https://crowd.dev): Find high-intent accounts in your developer data ([GitHub repo](https://github.com/CrowdDotDev/crowd.dev))
 * [OpenSparta](https://opensparta.com/en): Telegram operations SaaS workspace for conversation discovery, connected-account management, and proxy operations.
 * [SeedTopic](https://seedtopic.com/en/home): Self-serve Reddit community marketing platform and OpenAPI 3.1 REST API with free real-time brand diagnostics, subreddit rule pre-checks, scheduled posting, logged-out visibility verification, daily post impression screenshots, and 48h-30d retention guarantees.
+* [Founder Meetup Kit](https://github.com/unicorn-embassy/founder-meetup-kit): An Excel planner and a Claude Code and Codex skill for founder meetups. Check when to close registration, time the agenda and find old venue details in local files.
 
 ## Diversity, Equity and Inclusion
 
