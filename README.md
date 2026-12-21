@@ -186,6 +186,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [daily.dev](https://daily.dev): Developer content platform with 1M+ developers. Offers native feed ads and newsletter sponsorships to reach software engineers. [Advertise](https://business.daily.dev)
 * [Carbon Ads](https://www.carbonads.net/): Developer-focused ad network serving tech audiences across blogs and documentation sites.
 * [EthicalAds](https://www.ethicalads.io/): Privacy-focused advertising for developer audiences, popular in open source documentation.
+* [Software Engineering Newsletters](https://b2binfluencer.marketing/newsletters/topic/software-engineering/): Compare engineering newsletters by subject and check which developer tools have sponsored them.
 
 ## Websites to Publish Articles
 * [dzone](https://dzone.com/)
