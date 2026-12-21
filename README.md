@@ -127,7 +127,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Sourced](https://sourced.sh/): Generate hosted API docs, TypeScript/Python SDKs, llms.txt and MCP servers from an OpenAPI spec.
 
 ## Product feedback
-* [Haxor](https://haxor.sh/platform/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
+* [Haxor](https://haxor.sh/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
 * [UserVoice](https://uservoice.com): User feedback software to help you listen to your customers, focus product development efforts on features that matter, and innovate efficiently.
 * [HotJar](https://www.hotjar.com/): Record and replay onboarding flows. Cheaper than FullStory.
 
