@@ -83,6 +83,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Observable](https://observablehq.com/): Explore, analyze, and explain data. As a team.
 * [Jupyter](https://jupyter.org/): Project Jupyter develops open-source software, open standards, and services for interactive computing across dozens of programming languages.
 * [replit](https://replit.com/): Code, create, and learn together.
+* [Certificats Minute](https://certificats.hostpilote.com/?ref=gh-awesome-devrel): Paste a list of attendee names and get one PDF certificate of attendance per person for a workshop or meetup, with a free preview before paying for the batch.
 
 ## Meeting scheduler
 * [claralabs.com](https://claralabs.com/): Clara is your partner in doing great work - a virtual employee that schedules your meetings.
