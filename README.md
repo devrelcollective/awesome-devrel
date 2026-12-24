@@ -127,7 +127,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Sourced](https://sourced.sh/): Generate hosted API docs, TypeScript/Python SDKs, llms.txt and MCP servers from an OpenAPI spec.
 
 ## Product feedback
-* [Haxor](https://haxor.sh/platform/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
+* [Haxor](https://haxor.sh/): Haxor is the platform for developer experience feedback. Learn how to improve your DX by watching developers build with your product.
 * [UserVoice](https://uservoice.com): User feedback software to help you listen to your customers, focus product development efforts on features that matter, and innovate efficiently.
 * [HotJar](https://www.hotjar.com/): Record and replay onboarding flows. Cheaper than FullStory.
 
@@ -154,6 +154,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [StreamYard](https://streamyard.com/): StreamYard is a live streaming studio in your browser. Interview guests, brand your broadcast, and much more. Stream directly to Facebook, YouTube, LinkedIn, and other platforms.
 * [Restream](https://restream.io/): Restream allows you to stream live to 30+ social platforms at once.
 * [Zoom.us](https://zoom.us/): Great service for hold and record videocalls. Also saves any chat messages into a separate file.
+* [Marly Studio](https://marly.studio/): Turn recorded talks and live demos into short vertical clips with captions. Free for 1 hour per week without login or 3 hours per week with Google sign-in.
 
 ## Form creation
 * [typeform.com](https://www.typeform.com/): Build beautiful, engaging, and conversational online forms, surveys, quizzes, landing pages, and much more
