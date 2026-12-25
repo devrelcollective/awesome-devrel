@@ -45,6 +45,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 
 ## Community forums
 * [discourse.org](https://www.discourse.org): Open-source, community-minded forum software
+* [flarum.org](https://flarum.org): Free, open-source forum software built with PHP and Mithril.js, designed to be fast, simple, and extensible
 * [vanillaforums.com](https://vanillaforums.com/en/software/): Vanilla offers a highly brandable and extensible solution for support, Q&A and ideation forums.
 * [Answer](https://answer.dev/): A Q&A platform software for teams at any scales. Whether it’s a community forum, help center, or knowledge management platform, you can always count on Answer.
 
