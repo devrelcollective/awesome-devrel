@@ -135,6 +135,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Cleanshot X](https://cleanshot.com/) (for Mac): Easily capture your screen in images, GIFs and videos. Powerful tooling for making good-looking screenshots.
 * [Cockos LICEcap](https://www.cockos.com/licecap/) (for Windows): LICEcap can capture an area of your desktop and save it directly to .GIF (for viewing in web browsers, etc) or .LCF (see below).
 * [EZGif](https://ezgif.com/): Online Gif editor - crop, add text, trim, add effects, censor - all online.
+* [Framecrumb](https://mokeleke.github.io/framecrumb/playwright/) turns screen recordings and Playwright traces into GIFs for READMEs. Zoom in on clicks and set a file size limit in the browser.
 * [gifcurry](https://github.com/lettier/gifcurry) (for Linux/Mac): Gif editor to add text, trim, and add other effects.
 * [gifbrewery](https://gifbrewery.tumblr.com/) (for Mac): Creating fine-crafted GIFs for Mac users worldwide. ***Note: No longer in development***
 * [gifsicle](https://github.com/kohler/gifsicle): Optimize and edit GIFs for sharing.
