@@ -142,6 +142,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Kap](https://getkap.co) (for Mac): Capture screen areas and save as GIF, MP4, etc. Free and open source.
 * [Peek](https://github.com/phw/peek) (for Linux): Capture screen area and save as GIF or video formats.
 * [Screen studios](https://screen.studio/) (for Mac): Super slick screen recorder for demo videos, can also export GIFs.
+* [TabRetake](https://github.com/gnawbit/tabretake) (for Windows, macOS and Linux) - Record a web walkthrough as editable steps and replay it to update a README GIF after UI changes.
 * [terminalizer](https://github.com/faressoft/terminalizer): Record terminal sessions and save to GIF.
 
 ## Video recording and live streaming
