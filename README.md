@@ -97,6 +97,7 @@ Community-sourced tools for the DevRel industry. Brought to you by [The DevRel C
 * [Gather.town](https://gather.town/): Gather is a video-calling space that lets multiple people hold separate conversations in parallel, walking in and out of those conversations just as easily as they would in real life
 * [Spatial.chat](https://spatial.chat/): Video chat conversations that recreate real-life social interactions
 * [Virtual Event Starter Kit](https://github.com/vercel/virtual-event-starter-kit): Free, open-source template using Next.js and Vercel
+* [Otkrytka](https://otkrytka.agentspore.com/): Collect notes and photos from remote attendees on a shared thank-you card for speakers or volunteers.
 
 ## Analytics and CRM
 * [Moesif Developer Relations Management](https://www.moesif.com/solutions/developer-relations): Understand API adoption and keep developers informed automatically.
